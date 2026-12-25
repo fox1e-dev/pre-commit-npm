@@ -4,4 +4,4 @@ A [pre-commit](https://pre-commit.com/) hook for running [npm](https://www.npmjs
 
 ## Usage
 
-By default the hook runs `npm` using `args`
+The hook runs `npm`, you need to supply `args` to do your stuff
