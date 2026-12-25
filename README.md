@@ -11,7 +11,7 @@ Example usage:
 ```yaml
 repos:
   - repo: https://github.com/fox1e-dev/pre-commit-npm
-    rev: v0.1.0
+    rev: v1.0.0
     hooks:
       - id: npm
         name: npm ci
